@@ -1,0 +1,15 @@
+# 개인정보가 든 엑셀과 사내 계정 설정은 올리지 않는다
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.numbers
+*.ods
+.~lock.*#
+~$*
+settings.json
+__pycache__/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
